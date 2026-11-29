@@ -51,11 +51,11 @@
                 "id": 155220641,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T14:18:40Z",
-                "open_issues": 1206,
+                "last_commit": "2026-11-29T16:07:58Z",
+                "open_issues": 1234,
                 "owner": "huggingface",
                 "repo": "transformers",
-                "stars": 169313,
+                "stars": 169375,
                 "topics": [
                   "audio",
                   "deep-learning",
@@ -550,7 +550,7 @@
                 "language": null,
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-04-22T19:51:29Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "conda-forge",
                 "repo": "pytorch-pretrained-bert-feedstock",
                 "stars": 0,
@@ -723,7 +723,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32206,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -1552,7 +1552,7 @@
                 "open_issues": 60,
                 "owner": "allenai",
                 "repo": "scibert",
-                "stars": 1717,
+                "stars": 1718,
                 "topics": [
                   "bert",
                   "nlp",
@@ -2588,7 +2588,7 @@
                 "open_issues": 146,
                 "owner": "macanv",
                 "repo": "BERT-BiLSTM-CRF-NER",
-                "stars": 4904,
+                "stars": 4903,
                 "topics": [
                   "bert",
                   "bert-bilstm-crf",
@@ -3129,7 +3129,7 @@
                 "open_issues": 48,
                 "owner": "Tiiiger",
                 "repo": "bert_score",
-                "stars": 1923,
+                "stars": 1922,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing"
@@ -3450,7 +3450,7 @@
                 "open_issues": 21,
                 "owner": "jessevig",
                 "repo": "bertviz",
-                "stars": 8225,
+                "stars": 8227,
                 "topics": [
                   "bert",
                   "gpt2",
@@ -3660,11 +3660,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:15:05Z",
-                "open_issues": 2207,
+                "last_commit": "2026-11-29T16:24:19Z",
+                "open_issues": 2208,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18576,
+                "stars": 18586,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -3689,7 +3689,7 @@
                 "open_issues": 304,
                 "owner": "jina-ai",
                 "repo": "clip-as-service",
-                "stars": 12840,
+                "stars": 12841,
                 "topics": [
                   "bert",
                   "bert-as-service",
@@ -3995,7 +3995,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T13:57:22Z",
-                "open_issues": 1332,
+                "open_issues": 1339,
                 "owner": "huggingface",
                 "repo": "sentence-transformers",
                 "stars": 19314,
@@ -4155,7 +4155,7 @@
                 "open_issues": 38,
                 "owner": "graykode",
                 "repo": "nlp-tutorial",
-                "stars": 14932,
+                "stars": 14931,
                 "topics": [
                   "attention",
                   "bert",
@@ -4212,7 +4212,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:25:48.760Z",
+    "last_updated": "2026-11-29T16:32:14.335Z",
     "original_repository_info": {
       "archived": false,
       "description": "bert nlp papers, applications and  github resources, including the newst xlnet  ， BERT、XLNet 相关论文和 github 项目",
