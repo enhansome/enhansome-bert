@@ -51,11 +51,11 @@
                 "id": 155220641,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T20:27:14Z",
-                "open_issues": 1236,
+                "last_commit": "2026-12-02T05:01:07Z",
+                "open_issues": 1234,
                 "owner": "huggingface",
                 "repo": "transformers",
-                "stars": 169437,
+                "stars": 169495,
                 "topics": [
                   "audio",
                   "deep-learning",
@@ -123,7 +123,7 @@
                 "open_issues": 137,
                 "owner": "dbiir",
                 "repo": "UER-py",
-                "stars": 3117,
+                "stars": 3118,
                 "topics": [
                   "albert",
                   "bart",
@@ -723,7 +723,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32207,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -748,7 +748,7 @@
                 "open_issues": 79,
                 "owner": "PaddlePaddle",
                 "repo": "ERNIE",
-                "stars": 7744,
+                "stars": 7746,
                 "topics": [
                   "ernie",
                   "ernie-45",
@@ -776,7 +776,7 @@
                 "open_issues": 79,
                 "owner": "PaddlePaddle",
                 "repo": "ERNIE",
-                "stars": 7744,
+                "stars": 7746,
                 "topics": [
                   "ernie",
                   "ernie-45",
@@ -1042,7 +1042,7 @@
                 "open_issues": 3,
                 "owner": "cedrickchee",
                 "repo": "awesome-transformer-nlp",
-                "stars": 1150,
+                "stars": 1151,
                 "topics": [
                   "attention-mechanism",
                   "awesome",
@@ -1598,7 +1598,7 @@
                 "open_issues": 7,
                 "owner": "kexinhuang12345",
                 "repo": "clinicalBERT",
-                "stars": 455,
+                "stars": 456,
                 "topics": [
                   "clinicalbert",
                   "hospital-readmission",
@@ -1651,7 +1651,7 @@
                 "open_issues": 323,
                 "owner": "NVIDIA",
                 "repo": "DeepLearningExamples",
-                "stars": 14891,
+                "stars": 14890,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -2616,7 +2616,7 @@
                 "open_issues": 78,
                 "owner": "kaiyinzhou",
                 "repo": "BERT-NER",
-                "stars": 1275,
+                "stars": 1274,
                 "topics": [
                   "bert",
                   "conll-2003",
@@ -3660,11 +3660,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T20:30:17Z",
-                "open_issues": 2221,
+                "last_commit": "2026-12-02T04:49:35Z",
+                "open_issues": 2262,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18593,
+                "stars": 18605,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -3689,7 +3689,7 @@
                 "open_issues": 304,
                 "owner": "jina-ai",
                 "repo": "clip-as-service",
-                "stars": 12840,
+                "stars": 12841,
                 "topics": [
                   "bert",
                   "bert-as-service",
@@ -3994,11 +3994,11 @@
                 "id": 198616978,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T18:38:25Z",
-                "open_issues": 1326,
+                "last_commit": "2026-12-01T14:10:26Z",
+                "open_issues": 1315,
                 "owner": "huggingface",
                 "repo": "sentence-transformers",
-                "stars": 19321,
+                "stars": 19323,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:37:06.391Z"
@@ -4155,7 +4155,7 @@
                 "open_issues": 38,
                 "owner": "graykode",
                 "repo": "nlp-tutorial",
-                "stars": 14930,
+                "stars": 14931,
                 "topics": [
                   "attention",
                   "bert",
@@ -4186,7 +4186,7 @@
                 "open_issues": 21,
                 "owner": "dragen1860",
                 "repo": "TensorFlow-2.x-Tutorials",
-                "stars": 6341,
+                "stars": 6340,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -4212,7 +4212,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:31:47.994Z",
+    "last_updated": "2026-12-02T05:01:47.562Z",
     "original_repository_info": {
       "archived": false,
       "description": "bert nlp papers, applications and  github resources, including the newst xlnet  ， BERT、XLNet 相关论文和 github 项目",
